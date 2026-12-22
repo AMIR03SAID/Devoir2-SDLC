@@ -1,7 +1,0 @@
-target
-data
-.git
-.github
-.idea
-*.md
-.env
