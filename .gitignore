@@ -36,3 +36,4 @@ data/
 ### Secrets / local ###
 .env
 data/
+actions-runner/

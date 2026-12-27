@@ -17,6 +17,6 @@ public class InfoController {
 
     @GetMapping
     public Map<String, String> info() {
-        return Map.of("application", "model-registry", "commit", commit);
+	return Map.of("application", "model-registry", "commit", commit, "version", "1.1");
     }
 }
